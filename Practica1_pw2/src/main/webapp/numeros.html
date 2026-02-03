@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cálculo de Números</title>
+    <style>
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            width: 450px; 
+        }
+
+        h2 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 1.4rem;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #34495e;
+            font-weight: bold;
+        }
+
+        input[type="text"], select {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 1px solid #dcdde1;
+            border-radius: 5px;
+            box-sizing: border-box;
+            font-size: 14px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #27ae60; 
+            border: none;
+            border-radius: 5px;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background-color: #219150;
+        }
+
+        .back-link {
+            display: block;
+            text-align: center;
+            margin-top: 15px;
+            color: #7f8c8d;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        .info {
+            font-size: 0.8rem;
+            color: #95a5a6;
+            margin-top: -15px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Ejercicio 2: Estadísticas de Números</h2>
+        
+        <form action="ServletNumeros" method="post">
+            <label>Ingrese números separados por comas:</label>
+            <input type="text" name="listaNumeros" placeholder="Ej: 5,10,15,10,8" required>
+            <p class="info">Nota: Para Mayor/Menor se evalúan los primeros 3 números.</p>
+
+            <label>Seleccione la operación:</label>
+            <select name="operacion">
+                <option value="mayor">Encontrar el Mayor (de los primeros 3)</option>
+                <option value="menor">Encontrar el Menor (de los primeros 3)</option>
+                <option value="moda">Valor que más se repite (Moda)</option>
+            </select>
+
+            <button type="submit">Procesar Datos</button>
+        </form>
+
+        <a href="Menu.html" class="back-link">← Volver al Menú Principal</a>
+    </div>
+
+</body>
+</html>
